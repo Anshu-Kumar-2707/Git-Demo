@@ -10,10 +10,18 @@ git clone HTTPS Link
 git status
 
 For Add :- Adds new or changes files in your working directory to the Git storage Area
-git add <File Name>
+# git add File Name
 
 For Commit :- It is the record or change
-git commit -m"some message"
+# git commit -m"some message"
 
 For Push :- Upload local repo content to remote repo
-git push origin main
+# git push origin main
+
+init :- Used o create a new git repo
+# git init
+# git remote add origin <link>
+# git remote -v (to verify remote)
+# git branch (to check branch)
+# git branch -M main (to rename branch)
+# git push origin main
