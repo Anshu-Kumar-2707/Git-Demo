@@ -38,3 +38,6 @@ git branch -d <branch name> (to delete branch)
 git diff <branch name>  (to compare commits, branches, files & more)
 git merge <branch name> (to merge 2 branches)   OR CREATE A PR (pull request)
 Pull request :- It lets you tell others about changes you have pushed to branch in a respiratory on GitHub.
+
+# git pull origin main
+Used to fetch and download content from a remote repo and immediately update the local repo to match that content
