@@ -1,3 +1,4 @@
+
 # Git-Demo
 Learning more about Git And Github
 # Learner
@@ -27,3 +28,6 @@ init :- Used o create a new git repo
 # git push origin main
 
 For shortcut :- Use "git push -u origin main" (After this we can use only "git push").
+
+<img width="485" height="413" alt="Screenshot 2026-12-26 122127" src="https://github.com/user-attachments/assets/764e4ffc-43b3-4579-b281-0da5eafa1133" />
+
