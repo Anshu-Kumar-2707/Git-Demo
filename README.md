@@ -45,3 +45,18 @@ Used to fetch and download content from a remote repo and immediately update the
 
 # Merge Conflict
 An event that takes place when Git is unable to automatically resolve differences in code between two commits.
+
+# Fixing mistakes
+# CASE 1:- 
+Staged Changes (remove last added term) :- (git reset <file name>):- (for single file) AND (git reset):- (for All file)
+
+# CASE 2:-
+Commited changes (for one commit) :- git reset HEAD~1
+
+# CASE 3:-
+Commited changes (for many commits) :- git reset <commit hash>  AND git reset --hard <commit hash>
+
+# Forking
+A fork is a new respiratory that shares code and visibility settings with the original "upstream" respiratory.  [Fork is a rough copy]
+
+
