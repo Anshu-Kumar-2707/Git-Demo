@@ -42,3 +42,6 @@ Pull request :- It lets you tell others about changes you have pushed to branch 
 
 # git pull origin main
 Used to fetch and download content from a remote repo and immediately update the local repo to match that content
+
+# Merge Conflict
+An event that takes place when Git is unable to automatically resolve differences in code between two commits.
