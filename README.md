@@ -9,11 +9,11 @@ git clone HTTPS Link
 # For status
 git status
 
-# For Add :- Adds new or changes files in your working directory to the Git storage Area
+For Add :- Adds new or changes files in your working directory to the Git storage Area
 git add <File Name>
 
-# For Commit :- It is the record or change
+For Commit :- It is the record or change
 git commit -m"some message"
 
-# For Push :- Upload local repo content to remote repo
+For Push :- Upload local repo content to remote repo
 git push origin main
