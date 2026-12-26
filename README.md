@@ -25,3 +25,5 @@ init :- Used o create a new git repo
 # git branch (to check branch)
 # git branch -M main (to rename branch)
 # git push origin main
+
+For shortcut :- Use "git push -u origin main" (After this we can use only "git push").
